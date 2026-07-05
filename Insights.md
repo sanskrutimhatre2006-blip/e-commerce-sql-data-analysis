@@ -31,7 +31,7 @@
 
  # Monthly Revenue Trends
 
- Highest Revenue Month: **Month 8 → ₹1,071,268**
+ Highest Revenue Month: **Month 8 = ₹1,071,268**
  Strong Months: **Month 3, Month 12**
  Lowest Revenue Months: **Month 5, Month 6, Month 10**
 
